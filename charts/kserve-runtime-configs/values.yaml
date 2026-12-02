@@ -94,7 +94,7 @@ kserve:
     tritonserver:
       disabled: false
       image: nvcr.io/nvidia/tritonserver
-      tag: 23.05-py3
+      tag: 26.11-py3
       imagePullSecrets: []
       imagePullPolicy: IfNotPresent
       securityContext:
