@@ -8,7 +8,7 @@ kserve:
     tensorflow:
       disabled: false
       image: tensorflow/serving
-      tag: 2.6.2
+      tag: 2.21.0
       imagePullSecrets: []
       imagePullPolicy: IfNotPresent
       securityContext:
