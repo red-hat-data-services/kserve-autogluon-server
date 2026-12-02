@@ -173,7 +173,7 @@ kserve:
     torchserve:
       disabled: false
       image: pytorch/torchserve-kfs
-      tag: 0.9.0
+      tag: 0.12.0
       serviceEnvelopePlaceholder: "{{.Labels.serviceEnvelope}}"
       imagePullSecrets: []
       imagePullPolicy: IfNotPresent
